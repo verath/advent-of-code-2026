@@ -5,7 +5,9 @@ requires-python = ">=3.15"
 dependencies = []
 
 [tool.uv.workspace]
-members = []
+members = [
+    "day1",
+]
 
 [tool.pytest.ini_options]
 python_files = ["day*.py"]
